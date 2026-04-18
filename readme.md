@@ -1,4 +1,4 @@
-# C²DLM: Causal Concept-Guided Diffusion Large Language Model
+# [ACL 2026 findings] C²DLM: Causal Concept-Guided Diffusion Large Language Model
 
 This repository contains the official implementation for the paper "C²DLM: Causal Concept-Guided Diffusion Large Language Models".
 
